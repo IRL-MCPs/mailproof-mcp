@@ -12,5 +12,6 @@
       "type": "http",
       "url": "https://mailproofhq.com/mcp"
     }
-  }
+  },
+  "privacyPolicyUrl": "https://mailproofhq.com/privacy"
 }
