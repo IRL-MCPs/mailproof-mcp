@@ -1,16 +1,16 @@
 {
   "name": "mailproof",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Independent mailroom connector by IRL-MCPs to format, preview, and dispatch physical First-Class letters and Certified Mail with Return Receipt using a built-in double-window envelope PDF generator.",
   "author": {
     "name": "IRL-MCPs"
   },
-  "homepage": "https://uspsproof.com",
+  "homepage": "https://mailproofhq.com",
   "license": "MIT",
   "mcpServers": {
     "mailproof": {
       "type": "http",
-      "url": "https://uspsproof.com/mcp"
+      "url": "https://mailproofhq.com/mcp"
     }
   }
 }
